@@ -1,4 +1,3 @@
-# isitgoodfor.me
 
 # Zooja Font
 [Aerotype](www.aerotype.com)
